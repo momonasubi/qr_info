@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>学生情報 | TK240164</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans',
+                 'Yu Gothic', 'Meiryo', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 24px;
+  }
+  .card {
+    background: #fff;
+    padding: 56px 64px;
+    border-radius: 20px;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+    text-align: center;
+    max-width: 90%;
+    animation: fadeIn 0.6s ease-out;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .logo {
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    color: #aaa;
+    margin-bottom: 32px;
+    font-weight: 600;
+  }
+  .label {
+    color: #999;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+  .id {
+    font-size: 36px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 28px;
+    font-family: 'SF Mono', Menlo, Consolas, monospace;
+    letter-spacing: 0.05em;
+  }
+  .name {
+    font-size: 40px;
+    font-weight: 700;
+    color: #1a1a1a;
+    letter-spacing: 0.02em;
+  }
+  .divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #ddd, transparent);
+    margin: 24px 0;
+  }
+  @media (max-width: 480px) {
+    .card { padding: 40px 32px; }
+    .id { font-size: 28px; }
+    .name { font-size: 32px; }
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="logo">IPUT TOKYO</div>
+  <div class="label">STUDENT ID</div>
+  <div class="id">TK240164</div>
+  <div class="divider"></div>
+  <div class="label">NAME</div>
+  <div class="name">藤井 翼</div>
+</div>
+</body>
+</html>
